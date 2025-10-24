@@ -1,0 +1,60 @@
+#include <stdio.h>
+
+int main() {
+    int colorChoice, layoutChoice, fontChoice;
+
+    printf("===== WORDPRESS THEME CUSTOMIZER (SIMULATION) =====\n");
+
+    printf("\nChoose Theme Color:\n");
+    printf("1. Light\n");
+    printf("2. Dark\n");
+    printf("3. Blue\n");
+    printf("Enter your choice: ");
+    scanf("%d", &colorChoice);
+
+    printf("\nChoose Layout Style:\n");
+    printf("1. Single Column\n");
+    printf("2. Two Column\n");
+    printf("3. Grid Layout\n");
+    printf("Enter your choice: ");
+    scanf("%d", &layoutChoice);
+
+    printf("\nChoose Font Style:\n");
+    printf("1. Sans Serif\n");
+    printf("2. Serif\n");
+    printf("3. Monospace\n");
+    printf("Enter your choice: ");
+    scanf("%d", &fontChoice);
+
+    printf("\n----------------------------------------\n");
+    printf("Your Custom Theme Settings:\n");
+
+    printf("Color: ");
+    switch(colorChoice) {
+        case 1: printf("Light\n"); break;
+        case 2: printf("Dark\n"); break;
+        case 3: printf("Blue\n"); break;
+        default: printf("Default (Light)\n"); break;
+    }
+
+    printf("Layout: ");
+    switch(layoutChoice) {
+        case 1: printf("Single Column\n"); break;
+        case 2: printf("Two Column\n"); break;
+        case 3: printf("Grid Layout\n"); break;
+        default: printf("Default (Single Column)\n"); break;
+    }
+
+    printf("Font: ");
+    switch(fontChoice) {
+        case 1: printf("Sans Serif\n"); break;
+        case 2: printf("Serif\n"); break;
+        case 3: printf("Monospace\n"); break;
+        default: printf("Default (Sans Serif)\n"); break;
+    }
+
+    printf("----------------------------------------\n");
+    printf("Theme Applied Successfully!\n");
+
+    return 0;
+}
