@@ -1,0 +1,54 @@
+/* Default Light Theme */
+body.light {
+    background-color: #ffffff;
+    color: #222222;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Dark Theme */
+body.dark {
+    background-color: #222222;
+    color: #f1f1f1;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Font Customization */
+body.serif-font {
+    font-family: 'Georgia', serif;
+}
+
+/* General Styles */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #4b8ef1;
+    color: white;
+    border-radius: 8px;
+}
+
+main {
+    text-align: center;
+    padding: 40px;
+}
+
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4b8ef1;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2d6cdf;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    color: gray;
+}
